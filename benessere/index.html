@@ -1,6 +1,133 @@
 <!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Askylo Studio per studi di massaggi, estetica e benessere</title>
+<title>Gestionale per studi di massaggi, estetica e benessere · Askylo Studio</title>
 <meta name="description" content="Agenda e schede clienti per gli studi di trattamenti: la pagina che il cliente apre, l'agenda a cui chiedere, e presto il gestionale dentro il tuo Claude.">
+<link rel="canonical" href="https://askylostudio.it/benessere/">
+<link rel="alternate" type="text/markdown" href="index.md" title="Questa pagina in Markdown">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="Askylo Studio">
+<meta property="og:title" content="Gestionale per studi di massaggi, estetica e benessere · Askylo Studio">
+<meta property="og:description" content="Agenda e schede clienti per gli studi di trattamenti: la pagina che il cliente apre, l&#x27;agenda a cui chiedere, e presto il gestionale dentro il tuo Claude.">
+<meta property="og:url" content="https://askylostudio.it/benessere/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://askylostudio.it/#organizzazione",
+   "name": "Askylo",
+   "url": "https://askylostudio.it/"
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://askylostudio.it/benessere/#app",
+   "name": "Askylo Studio per studi di massaggi, estetica e benessere",
+   "url": "https://askylostudio.it/benessere/",
+   "applicationCategory": "BusinessApplication",
+   "applicationSubCategory": "Gestionale per studi di massaggi, massofisioterapia, estetica e benessere",
+   "operatingSystem": "Web",
+   "inLanguage": "it",
+   "description": "Agenda e schede clienti per gli studi di trattamenti: ogni cliente ha la sua pagina con il percorso, l'agenda risponde alle domande, importa lo storico da Melon e da altri gestionali, riceve le prenotazioni di Treatwell. Il connettore per Claude è in arrivo.",
+   "featureList": [
+    "Scheda cliente con ultimo pagamento, indicazioni e preferenze",
+    "Pagina personale del cliente, senza app",
+    "Agenda per sala",
+    "Pacchetti e buoni regalo",
+    "Treatwell e Google Calendar",
+    "Importazione da Melon e da altri gestionali",
+    "Analisi ed export in Excel",
+    "Funziona senza rete",
+    "10 lingue",
+    "Dati nell'Unione europea"
+   ],
+   "audience": {
+    "@type": "BusinessAudience",
+    "audienceType": "Studi di massaggi e benessere, massofisioterapisti, estetiste"
+   },
+   "isPartOf": {
+    "@id": "https://askylostudio.it/clientylo/#app"
+   },
+   "publisher": {
+    "@id": "https://askylostudio.it/#organizzazione"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://askylostudio.it/benessere/#domande",
+   "url": "https://askylostudio.it/benessere/",
+   "inLanguage": "it",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Quale gestionale per uno studio di massaggi ha la scheda cliente con pagamenti e preferenze?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Askylo Studio, il gestionale per studi di massaggi, estetica e benessere. Quando il cliente entra, in trenta secondi hai davanti quanto ha pagato l'ultima volta, le indicazioni e come vuole la seduta. L'archivio sta sul telefono e sul computer: le schermate non aspettano la rete, e se la rete manca si lavora lo stesso."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "I clienti devono scaricare un'app?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No: ogni cliente ha la sua pagina, aperta da un link personale su WhatsApp, senza app e senza password (una password la può mettere lui, se vuole). Dentro ci sono le sedute fatte, le prossime tappe del percorso e il tempo in più guadagnato; prima della seduta dice come la vuole (sala, pressione, aromi da evitare), dopo dice com'è andata."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Posso importare i dati da Melon o da un altro gestionale?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sì: Askylo Studio importa lo storico da Melon e da altri gestionali, e reimportare non crea doppioni."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Si collega a Treatwell e a Google Calendar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sì: le prenotazioni di Treatwell entrano da sole nell'agenda, e l'agenda esce su Google Calendar come «Occupato», senza nomi."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Gestisce pacchetti e buoni regalo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sì: il conto delle sedute rimaste, i buoni regalo con il codice e il voucher da stampare con la grafica dello studio. Il pagamento dalla pagina del cliente con PayPal è in arrivo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Posso fare domande al gestionale, o usarlo con Claude?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nel gestionale c'è una casella sola: alle domande su come si fa risponde la guida, sul dispositivo; per le domande sui numeri un modello traduce la richiesta in una ricerca che l'app esegue sulla sua copia, senza vedere l'archivio, e i nomi dei clienti gli arrivano già coperti. Il connettore per Claude è in arrivo: in sola lettura, acceso dal titolare persona per persona; legge agenda, pagamenti e contatti, mai note, referti, misure o codice fiscale."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Come vengono trattati i dati sanitari dei clienti?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Il database è nell'Unione europea e ogni domenica l'archivio intero arriva per email ai titolari. Il gestionale non manda dati a nessun modello: chiede solo come cercare, e cerca da sé. La pagina del cliente riceve i campi uno per uno: note, documenti interni e misure riservate allo studio non ci arrivano mai."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Posso provarlo prima?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sì: c'è un gestionale demo con tre anni di sedute inventate per <a href=\"https://app.askylostudio.it/?demo=olistico\">massaggi e benessere</a>, <a href=\"https://app.askylostudio.it/?demo=massofisio\">massofisioterapia</a> e <a href=\"https://app.askylostudio.it/?demo=estetista\">estetica</a>. Con il tuo studio si comincia gratis."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 <meta name="theme-color" content="#1A2233">
 <link rel="icon" href="marchio.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -336,6 +463,16 @@ dialog.lb .cap2{color:#D7DCE6;font-size:14px;margin-top:10px;text-align:center}
 .offer .ctas{margin-top:28px}
 .cta{background:#FFF3C4;color:#1A2233;border:1px solid #F2B705;border-radius:var(--radius);padding:24px;margin-top:28px}
 .cta p{margin:0;font-size:17px}
+/* le domande (FAQ) */
+.domande{display:grid;gap:10px;margin-top:30px;max-width:860px}
+.domande details{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.domande summary{position:relative;cursor:pointer;list-style:none;padding:18px 58px 18px 22px;font:600 18px/1.3 var(--serif);letter-spacing:-.01em}
+.domande summary::-webkit-details-marker{display:none}
+.domande summary::after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--saffron-soft);color:var(--ink);font:600 18px/1 var(--sans)}
+.domande details[open] summary::after{content:"−"}
+.domande details p{margin:0;padding:0 22px 20px;color:var(--text2);font-size:16px;max-width:70ch}
+.domande details a{color:var(--teal);font-weight:600;text-underline-offset:2px}
+@media(max-width:600px){.domande summary{font-size:17px;padding:16px 52px 16px 18px}.domande details p{padding:0 18px 18px}}
 footer{padding:28px 0 48px;font-size:13px;color:var(--muted);border-top:1px solid var(--line)}
 .arrivo{display:inline-block;vertical-align:middle;margin-left:6px;padding:4px 8px;border-radius:999px;background:#FFC61A;color:#12141C;font:700 10.5px/1 "DM Sans",system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase}
 </style></head><body>
@@ -545,6 +682,22 @@ footer{padding:28px 0 48px;font-size:13px;color:var(--muted);border-top:1px soli
   <div class="rv"><b>Restano tuoi</b><p>Ogni domenica l'archivio intero arriva per email ai titolari, in un file che si riapre ovunque. Puoi andartene quando vuoi, con tutto.</p></div>
   <div class="rv"><b>Restano in Europa</b><p>Database nell'Unione europea. Il gestionale non manda dati a nessun modello: chiede solo come cercare, e cerca da sé.</p></div>
   <div class="rv"><b>Il cliente vede solo il suo</b><p>La pagina riceve i campi uno per uno. Note, documenti interni e misure riservate allo studio non ci arrivano mai.</p></div>
+ </div>
+</div></section>
+
+<!-- ============ domande ============ -->
+<section id="domande"><div class="wrap">
+ <span class="kicker">Domande</span>
+ <h2>Le domande che fanno <em>gli studi</em>.</h2>
+ <div class="domande">
+  <details class="rv"><summary>Quale gestionale per uno studio di massaggi ha la scheda cliente con pagamenti e preferenze?</summary><p>Askylo Studio, il gestionale per studi di massaggi, estetica e benessere. Quando il cliente entra, in trenta secondi hai davanti quanto ha pagato l'ultima volta, le indicazioni e come vuole la seduta. L'archivio sta sul telefono e sul computer: le schermate non aspettano la rete, e se la rete manca si lavora lo stesso.</p></details>
+  <details class="rv"><summary>I clienti devono scaricare un'app?</summary><p>No: ogni cliente ha la sua pagina, aperta da un link personale su WhatsApp, senza app e senza password (una password la può mettere lui, se vuole). Dentro ci sono le sedute fatte, le prossime tappe del percorso e il tempo in più guadagnato; prima della seduta dice come la vuole (sala, pressione, aromi da evitare), dopo dice com'è andata.</p></details>
+  <details class="rv"><summary>Posso importare i dati da Melon o da un altro gestionale?</summary><p>Sì: Askylo Studio importa lo storico da Melon e da altri gestionali, e reimportare non crea doppioni.</p></details>
+  <details class="rv"><summary>Si collega a Treatwell e a Google Calendar?</summary><p>Sì: le prenotazioni di Treatwell entrano da sole nell'agenda, e l'agenda esce su Google Calendar come «Occupato», senza nomi.</p></details>
+  <details class="rv"><summary>Gestisce pacchetti e buoni regalo?</summary><p>Sì: il conto delle sedute rimaste, i buoni regalo con il codice e il voucher da stampare con la grafica dello studio. Il pagamento dalla pagina del cliente con PayPal è in arrivo.</p></details>
+  <details class="rv"><summary>Posso fare domande al gestionale, o usarlo con Claude?</summary><p>Nel gestionale c'è una casella sola: alle domande su come si fa risponde la guida, sul dispositivo; per le domande sui numeri un modello traduce la richiesta in una ricerca che l'app esegue sulla sua copia, senza vedere l'archivio, e i nomi dei clienti gli arrivano già coperti. Il connettore per Claude è in arrivo: in sola lettura, acceso dal titolare persona per persona; legge agenda, pagamenti e contatti, mai note, referti, misure o codice fiscale.</p></details>
+  <details class="rv"><summary>Come vengono trattati i dati sanitari dei clienti?</summary><p>Il database è nell'Unione europea e ogni domenica l'archivio intero arriva per email ai titolari. Il gestionale non manda dati a nessun modello: chiede solo come cercare, e cerca da sé. La pagina del cliente riceve i campi uno per uno: note, documenti interni e misure riservate allo studio non ci arrivano mai.</p></details>
+  <details class="rv"><summary>Posso provarlo prima?</summary><p>Sì: c'è un gestionale demo con tre anni di sedute inventate per <a href="https://app.askylostudio.it/?demo=olistico">massaggi e benessere</a>, <a href="https://app.askylostudio.it/?demo=massofisio">massofisioterapia</a> e <a href="https://app.askylostudio.it/?demo=estetista">estetica</a>. Con il tuo studio si comincia gratis.</p></details>
  </div>
 </div></section>
 

@@ -1,0 +1,582 @@
+# Askylo: tutte le pagine in Markdown
+
+> Testo completo delle pagine pubbliche di askylostudio.it, per gli assistenti IA. Indice: https://askylostudio.it/llms.txt
+
+
+---
+
+Fonte: https://askylostudio.it/index.md
+
+# Askylo: la piazza delle domande e le sue app
+
+> Askylo è una famiglia di app. Al centro c'è Askylo Live, la piazza dove il pubblico chiede e chi crea risponde; intorno girano le app per creare: Scrivylo per i libri, Suonylo per il pianoforte, Clientylo per gli studi e Nutrylo per la cucina.
+
+Pagina: https://askylostudio.it/
+
+Con l'account Askylo si entra già in Askylo e in Scrivylo; le altre app arrivano una alla volta. Ogni app tiene i suoi dati per conto suo.
+
+## Askylo Live (askylo.com)
+
+Il pubblico chiede, chi parla risponde. E le domande restano.
+
+- Domande dal vivo, sondaggi e temi agli eventi
+- Le domande ai libri, con il QR stampato
+- Relatori, autori e professionisti a cui chiedere
+
+Sito: https://askylo.com/
+
+## Scrivylo
+
+Scrivi, impagina e fai leggere il tuo libro. In prova su invito.
+
+- La bacheca con personaggi, luoghi e linea del tempo
+- Impaginazione automatica per la stampa e l'ebook
+- I primi lettori con un link, prima di pubblicare
+
+Pagina: https://askylostudio.it/scrivylo/
+
+## Suonylo
+
+Il pianoforte che respira: ascolti, impari, suoni.
+
+- Un MIDI piatto suonato come un pianista
+- Medley a sorpresa e playlist legate dai ponti
+- Game, lezioni dieci minuti al giorno e Canta
+
+Pagina: https://askylostudio.it/suonylo/
+
+## Clientylo (prima Askylo Studio)
+
+Il gestionale per chi lavora con le persone.
+
+- La pagina del cliente, bella come un sito
+- Un gestionale che risponde alle tue domande
+- Un gestionale diverso per ogni mestiere
+
+Pagina: https://askylostudio.it/clientylo/
+
+Pagine per mestiere:
+
+- [Massaggi, estetica e benessere](https://askylostudio.it/benessere/)
+- [Scuole di ballo e aerofitness](https://askylostudio.it/scuole-di-ballo/)
+- [Gelaterie](https://askylostudio.it/gelaterie/)
+- Personal trainer, psicologia, insegnanti di musica, campeggi e B&B: nella pagina di [Clientylo](https://askylostudio.it/clientylo/)
+
+## Nutrylo (in arrivo)
+
+La settimana in cucina, con la lista della spesa pronta.
+
+- Il menù della settimana con la spesa stimata per negozio
+- Ricette adattate a Bimby, friggitrice e pentole
+- Per i nutrizionisti: piani e guide per i pazienti
+
+Pagina: https://askylostudio.it/nutrylo/
+
+## Come si parlano le app
+
+- Suonylo e Scrivylo: canzoni e metodi
+- Suonylo e Askylo Live: saggi e concerti
+- Suonylo e Clientylo: insegnanti di musica
+- Scrivylo e Askylo Live: QR nei libri e domande dei lettori
+- Askylo Live e Clientylo: eventi e alloggi
+- Nutrylo e Clientylo: nutrizionisti
+- Nutrylo e Scrivylo: ricettari
+
+## Contatti
+
+- Email: info@askylo.com
+- Privacy: https://askylo.com/privacy
+- Termini: https://askylo.com/termini
+
+
+---
+
+Fonte: https://askylostudio.it/clientylo/index.md
+
+# Clientylo: il gestionale per chi lavora con le persone
+
+> Clientylo (prima si chiamava Askylo Studio) è il gestionale di Askylo per chi lavora con i clienti. Ogni cliente ha una pagina tutta sua, bella come un sito, sul suo telefono: il percorso, le prenotazioni, il pacchetto, i messaggi. Lo studio, dall'altra parte, ha un gestionale che risponde alle domande. Un gestionale diverso per ogni mestiere.
+
+Pagina: https://askylostudio.it/clientylo/
+App: https://app.askylostudio.it/
+
+## La pagina del cliente
+
+Quello che il cliente fa sulla sua pagina (per esempio una prenotazione dal telefono) arriva da solo nel gestionale, nella schermata «Oggi», che si legge in trenta secondi.
+
+## Un gestionale che risponde
+
+Domande pronte che rispondono subito, con i conti fatti sul dispositivo: chi non viene da un mese? Quanto hai incassato? Quali pacchetti stanno finendo? Che orari hai liberi giovedì?
+
+Con parole proprie si può chiedere a Claude: il connettore per Claude legge l'agenda, ma non può cambiarla (sola lettura).
+
+## Ogni mestiere, il suo gestionale
+
+Ogni mestiere ha la sua struttura e la sua grafica, pensate parlando con chi lo fa. In comune restano l'accesso, i dati al sicuro e la pagina del cliente.
+
+- **Massaggi e benessere**: il percorso a tappe, i pacchetti con il risparmio, i referti InBody che il cliente apre dalla sua pagina. Pagina dedicata: https://askylostudio.it/benessere/
+- **Personal trainer**: schede, carichi proposti, l'allenamento a casa. Con la nutrizionista, anche «A tavola».
+- **Psicologia**: note cifrate sul dispositivo, consenso firmato col dito, pagina del paziente senza il nome nel link.
+- **Insegnanti di musica**: lezioni fisse, recuperi calcolati, il posto liberato offerto dalla pagina, il saggio. Con Suonylo per i compiti.
+- **Scuole di ballo**: corsi, presenze e la lezione fatta con chi c'era: musica, foto e video. Pagina dedicata: https://askylostudio.it/scuole-di-ballo/
+- **Gelaterie**: tessere e timbri, i gusti del giorno, le torte su ordinazione. Pagina dedicata: https://askylostudio.it/gelaterie/
+- **Campeggi e B&B**: tableau, mappa, la pagina del soggiorno con il check-in e il programma della sera.
+- **E poi**: asili nido, ripetizioni, artigiani, maneggi: schede e prototipi pronti, prima le interviste.
+
+## I clienti restano tuoi
+
+- Una copia di tutto sul dispositivo: funziona anche senza rete.
+- Il cestino per i ripensamenti.
+- Ogni domenica un backup intero, scaricabile.
+- Nessuno usa i clienti dello studio per altro.
+- Le idee si scrivono nel gestionale e ricevono un numero d'arrivo: si vede a che punto sono finché non arrivano nell'app.
+
+## Con le altre app di Askylo
+
+- **Askylo Live**: le domande del pubblico agli eventi, e il riquadro «Domande alla struttura» nella pagina del soggiorno.
+- **Suonylo**: per gli insegnanti di musica, i brani e i compiti dell'allievo, con il pianoforte.
+- **Nutrylo**: per i nutrizionisti, piani, ricette e spesa dentro la pagina del cliente.
+
+## Provalo
+
+Ogni demo ha uno studio d'esempio già pieno (studi, clienti e numeri sono inventati):
+
+- [Massaggi e benessere](https://app.askylostudio.it/?demo=olistico)
+- [Massofisioterapia](https://app.askylostudio.it/?demo=massofisio)
+- [Estetica](https://app.askylostudio.it/?demo=estetista)
+- [Personal trainer](https://app.askylostudio.it/demo/personal-trainer/)
+- [Insegnanti di musica](https://app.askylostudio.it/demo/musica/)
+- [Scuole di ballo](https://app.askylostudio.it/demo/ballo/)
+- [Gelaterie](https://app.askylostudio.it/demo/gelateria/)
+- [Campeggi e B&B](https://app.askylostudio.it/demo/ospitalita/)
+
+Prova gratis: https://app.askylostudio.it/
+
+
+---
+
+Fonte: https://askylostudio.it/benessere/index.md
+
+# Askylo Studio per studi di massaggi, estetica e benessere
+
+> Agenda e schede clienti per gli studi di trattamenti (massaggi e benessere, massofisioterapia, estetica). In più: ogni cliente ha la sua pagina, l'agenda risponde alle domande, e presto il connettore per Claude. Askylo Studio nasce dentro uno studio vero, dove ha sostituito l'app usata da anni. Oggi si chiama Clientylo.
+
+Pagina: https://askylostudio.it/benessere/
+Demo: [massaggi e benessere](https://app.askylostudio.it/?demo=olistico), [massofisioterapia](https://app.askylostudio.it/?demo=massofisio), [estetica](https://app.askylostudio.it/?demo=estetista) (studio, persone e numeri inventati)
+
+Le funzioni segnate «in arrivo» non ci sono ancora.
+
+## La regola che decide tutto
+
+Il cliente entra: in trenta secondi hai davanti quanto ha pagato l'ultima volta e come vuole la seduta. L'archivio sta sul telefono e sul computer: le schermate non aspettano la rete, e se la rete manca si lavora lo stesso. Dieci lingue per il gestionale e per la pagina del cliente. Un tocco sbagliato si annulla dal cestino. Giorno e notte. Dati nell'Unione europea. Importa da Melon.
+
+## 1. La pagina del cliente
+
+Un link personale su WhatsApp, niente app e niente password. Dentro c'è il suo percorso: le sedute fatte, le sale, la musica, il tempo in più guadagnato, le prossime tappe. Prima della seduta dice come la vuole (sala, pressione, aromi da evitare); dopo, com'è andata. Lo studio lo legge nell'agenda.
+
+- **InBody, letto sul telefono**: il referto in PDF si legge sul dispositivo, senza servizi esterni, solo dopo il consenso del cliente.
+- **La musica della seduta**: i brani di ogni seduta (Spotify); prima della prossima il cliente sceglie le playlist dello studio o aggiunge la sua.
+- **La timeline del ritmo**: a 3, 6, 12 mesi, le sedute fatte, quelle in agenda e dove cadrebbero le prossime.
+- **Paga dalla pagina** (in arrivo): pacchetti, sedute e buoni regalo con PayPal, anche in 3 rate.
+- **Una password, se la vuole**: il link basta; lo studio non vede e non imposta la password.
+- **Un messaggio senza nome**: il cliente può scrivere allo studio senza firmarsi.
+- **Porta un amico** (in arrivo).
+
+## 2. Chiedi all'agenda
+
+Una casella sola: come si fa, o quanto, chi, quando. Alle domande sul gestionale risponde la guida, sul dispositivo, senza rete. Le domande sui numeri un modello le traduce in una ricerca, che l'app esegue sulla sua copia: il modello non vede mai una riga dell'archivio, e i nomi dei clienti gli arrivano già coperti.
+
+## 3. Il connettore per Claude (in arrivo)
+
+Chi lavora nello studio collega Askylo Studio al suo Claude, sul computer o sul telefono. Claude legge l'agenda e la incrocia con posta, calendario e documenti. In sola lettura; lo accende il titolare, persona per persona, da Impostazioni → «Claude». Ogni lettura resta scritta.
+
+- **Cosa legge Claude**: nomi e contatti dei clienti; sedute (giorno, ora, trattamento, sala, operatore, se è pagata); pagamenti, pacchetti e buoni regalo; chi non torna da un po'.
+- **Cosa non esce mai**: indicazioni sui trattamenti, note e diario; feedback, misure InBody, documenti, referti; codice fiscale, fatturazione, indirizzi; il motivo degli impegni e i link segreti delle pagine.
+
+## L'agenda
+
+Si legge per sala: ogni seduta porta la foto della sala, la sigla del trattamento e il colore scelto. La prima seduta in assoluto di un cliente ha un alone d'oro. Sul computer si trascina, sul telefono si sceglie da un elenco.
+
+## Tutto quello che serve
+
+- **Promemoria su WhatsApp** (in arrivo): il giorno prima il messaggio è pronto, un tocco e parte.
+- **Treatwell e Google Calendar**: le prenotazioni di Treatwell entrano da sole; l'agenda esce come «Occupato», senza nomi.
+- **Pacchetti e buoni regalo**: il conto delle sedute rimaste, i buoni col codice, il voucher da stampare.
+- **Fatturazione dalla tessera** (in arrivo): dalla foto della tessera sanitaria, nome, data di nascita e codice fiscale; la foto non lascia il telefono.
+- **Analisi ed Excel**: incassi, sale, fasce orarie, disdette, ritardi, provenienza; export in Excel con i grafici.
+- **Arrivi da un'altra app**: importa lo storico da Melon e da altri gestionali; reimportare non crea doppioni.
+
+## I dati (sono dati sanitari)
+
+- **Restano tuoi**: ogni domenica l'archivio intero arriva per email ai titolari; ci si può andare via quando si vuole, con tutto.
+- **Restano in Europa**: database nell'Unione europea. Il gestionale non manda dati a nessun modello: chiede solo come cercare, e cerca da sé.
+- **Il cliente vede solo il suo**: note, documenti interni e misure riservate allo studio non arrivano alla sua pagina.
+
+## Domande frequenti
+
+### Quale gestionale per uno studio di massaggi ha la scheda cliente con pagamenti e preferenze?
+
+Askylo Studio, il gestionale per studi di massaggi, estetica e benessere. Quando il cliente entra, in trenta secondi hai davanti quanto ha pagato l'ultima volta, le indicazioni e come vuole la seduta. L'archivio sta sul telefono e sul computer: le schermate non aspettano la rete, e se la rete manca si lavora lo stesso.
+
+### I clienti devono scaricare un'app?
+
+No: ogni cliente ha la sua pagina, aperta da un link personale su WhatsApp, senza app e senza password (una password la può mettere lui, se vuole). Dentro ci sono le sedute fatte, le prossime tappe del percorso e il tempo in più guadagnato; prima della seduta dice come la vuole (sala, pressione, aromi da evitare), dopo dice com'è andata.
+
+### Posso importare i dati da Melon o da un altro gestionale?
+
+Sì: Askylo Studio importa lo storico da Melon e da altri gestionali, e reimportare non crea doppioni.
+
+### Si collega a Treatwell e a Google Calendar?
+
+Sì: le prenotazioni di Treatwell entrano da sole nell'agenda, e l'agenda esce su Google Calendar come «Occupato», senza nomi.
+
+### Gestisce pacchetti e buoni regalo?
+
+Sì: il conto delle sedute rimaste, i buoni regalo con il codice e il voucher da stampare con la grafica dello studio. Il pagamento dalla pagina del cliente con PayPal è in arrivo.
+
+### Posso fare domande al gestionale, o usarlo con Claude?
+
+Nel gestionale c'è una casella sola: alle domande su come si fa risponde la guida, sul dispositivo; per le domande sui numeri un modello traduce la richiesta in una ricerca che l'app esegue sulla sua copia, senza vedere l'archivio, e i nomi dei clienti gli arrivano già coperti. Il connettore per Claude è in arrivo: in sola lettura, acceso dal titolare persona per persona; legge agenda, pagamenti e contatti, mai note, referti, misure o codice fiscale.
+
+### Come vengono trattati i dati sanitari dei clienti?
+
+Il database è nell'Unione europea e ogni domenica l'archivio intero arriva per email ai titolari. Il gestionale non manda dati a nessun modello: chiede solo come cercare, e cerca da sé. La pagina del cliente riceve i campi uno per uno: note, documenti interni e misure riservate allo studio non ci arrivano mai.
+
+### Posso provarlo prima?
+
+Sì: c'è un gestionale demo con tre anni di sedute inventate per [massaggi e benessere](https://app.askylostudio.it/?demo=olistico), [massofisioterapia](https://app.askylostudio.it/?demo=massofisio) e [estetica](https://app.askylostudio.it/?demo=estetista). Con il tuo studio si comincia gratis.
+
+---
+
+Le funzioni descritte sono quelle del gestionale a ottobre 2026: alcune si accendono studio per studio, quelle segnate «in arrivo» non ci sono ancora. Fa parte di [Clientylo](https://askylostudio.it/clientylo/), un'app di [Askylo](https://askylostudio.it/).
+
+
+---
+
+Fonte: https://askylostudio.it/scuole-di-ballo/index.md
+
+# Askylo Studio per le scuole di ballo e aerofitness
+
+> Il gestionale delle scuole e degli insegnanti di ballo e aerofitness: corsi, presenze e quote come ogni gestionale, più la pagina dell'allievo col video della figura, il «Non ci sono» detto prima della lezione, la bilancia di coppia, l'agenda master per la direzione e un'agenda per ogni insegnante. Askylo Studio oggi si chiama Clientylo.
+
+Pagina: https://askylostudio.it/scuole-di-ballo/
+Demo: https://app.askylostudio.it/demo/ballo/ (la scuola «Accademia Clave», con persone e numeri inventati)
+Comincia gratis: https://app.askylostudio.it/?mestiere=ballo
+
+## La regola che decide tutto
+
+L'allievo entra in sala: in trenta secondi sai se ha pagato, se il certificato è in regola e con chi ballerà stasera. Askylo Studio tiene l'archivio sul telefono e sul computer della scuola: le schermate non aspettano la rete, e se la rete del seminterrato non c'è si lavora lo stesso. Le presenze si segnano in sala, con un tocco. Dieci lingue, per la scuola e per la pagina dell'allievo. Dati in Europa.
+
+## 1. La pagina dell'allievo
+
+Un link personale su WhatsApp: niente app, niente password. Dentro c'è il suo percorso.
+
+1. **Il video della figura**: ripreso a fine lezione, finisce sulla pagina di chi c'era e di chi non c'era, al posto del gruppo WhatsApp del corso.
+2. **Il repertorio**: le figure del suo livello, segnate man mano (fatte, di questa settimana, perse, da rivedere).
+3. **«Non ci sono», e il recupero**: lo dice prima della lezione; gli si propone la stessa lezione in un altro giorno dello stesso livello, e lui tiene il posto.
+4. **Il percorso**: le lezioni fatte, le settimane di fila, i livelli raggiunti e quante figure mancano al prossimo.
+5. **Com'era la lezione?**: troppo veloce, giusta, troppo lenta; la figura da rivedere; e un messaggio alla scuola senza il suo nome.
+6. **Serate, saggio e «In regola»**: «Ci sono» alla serata, il conto alla rovescia del saggio, il certificato che scade.
+
+## 2. La bilancia di coppia
+
+Ogni lezione in agenda porta la sua bilancia: quanti guidano, quanti seguono e quanti ci saranno stasera, con i «Non ci sono» già tolti e i recuperi già aggiunti.
+
+- In rosso i corsi sbilanciati, nella settimana e nell'elenco dei corsi.
+- Il ruolo sta sull'iscrizione: chi guida e chi segue, corso per corso.
+- Un recupero sposta il conto: chi tiene il posto martedì conta martedì.
+
+## 3. La direzione e gli insegnanti
+
+- Chi dirige vede la rete degli insegnanti: le coppie che insegnano insieme, chi può sostituire chi, i corsi di ognuno, chi è in sala adesso.
+- L'agenda master ha le lezioni di tutti, anche quando si accavallano (segnate in arancione); si trascinano, con «Annulla».
+- «Al posto di…» propone chi è libero a quell'ora, prima chi sostituisce di solito.
+- Ogni insegnante vede solo il suo: lezioni, allievi, presenze da segnare, «Non ci sono».
+- Il compenso del mese di ognuno, dalle ore fatte.
+
+## 4. Chiedi all'agenda
+
+Una casella sola per chiedere chi, quanti, quanto rende, con parole proprie. Un modello traduce la domanda in una ricerca, che l'app esegue sulla sua copia: il modello non vede mai una riga dell'archivio.
+
+## Tutto quello che serve
+
+- **Presenze in un tocco**: P, A, G dal telefono dell'insegnante; il registro si riempie da solo.
+- **Quote, iscrizione e tessera**: le quote del mese, chi deve pagare, l'iscrizione e la tessera federale di ogni anno.
+- **Certificati medici**: la scadenza sulla scheda e sulla pagina dell'allievo; l'elenco di chi scade nei prossimi trenta giorni.
+- **Prove e open day**: le prove gratuite in agenda, chi è venuto e non si è iscritto.
+- **Quanto rende ogni corso**: quote degli iscritti meno compenso della coppia e affitto del locale, al mese.
+- **Serate, stage e saggio**: eventi in agenda, i «Ci sono», i posti dello stage.
+- **Più sale, più sedi**: ogni lezione sa dove si fa.
+- **36 mesi di analisi**: allievi attivi, chi tiene i nuovi, incassi, provenienza, com'erano le lezioni; export in Excel.
+- **PC, tablet e telefono**: anche senza rete.
+
+## I dati
+
+- **Restano tuoi**: ogni domenica l'archivio intero arriva per email a chi dirige.
+- **Restano in Europa**: database a Francoforte. Il gestionale non manda dati a nessun modello.
+- **L'allievo vede solo il suo**: le note della scuola e i dati degli altri allievi non arrivano alla sua pagina.
+
+## Domande frequenti
+
+### Quale gestionale per una scuola di ballo tiene presenze, quote e certificati medici?
+
+Askylo Studio per scuole e insegnanti di ballo e aerofitness. Le presenze si segnano in sala con un tocco (P, A, G) dal telefono dell'insegnante e il registro del corso si riempie da solo. Sulla scheda di ogni allievo ci sono le quote del mese, l'iscrizione, la tessera federale e la scadenza del certificato medico, con l'elenco di chi scade nei prossimi trenta giorni.
+
+### Come faccio a sapere prima della lezione se mancano cavalieri?
+
+Ogni lezione in agenda ha la sua bilancia di coppia: quanti guidano, quanti seguono e quanti ci saranno stasera, con i «Non ci sono» già tolti e i recuperi già aggiunti. I corsi sbilanciati sono segnati in rosso; il ruolo, chi guida e chi segue, sta sull'iscrizione, corso per corso.
+
+### Gli allievi devono scaricare un'app?
+
+No. Ogni allievo riceve un link personale su WhatsApp, senza app e senza password. Sulla sua pagina trova il video della figura di ogni lezione, il repertorio, il livello, le serate e il saggio; prima della lezione dice «Ci sono» o «Non ci sono» e può tenere il posto in un recupero dello stesso livello.
+
+### Ogni insegnante può avere la sua agenda?
+
+Sì. Chi dirige ha l'agenda master con le lezioni di tutti e la rete degli insegnanti: chi insegna con chi, chi può sostituire chi. Ogni insegnante vede solo le sue lezioni, i suoi allievi e le presenze da segnare. Il gestionale calcola anche il compenso del mese di ognuno dalle ore fatte.
+
+### Posso sapere quanto rende ogni corso?
+
+Sì: corso per corso, al mese, le quote degli iscritti meno il compenso della coppia di insegnanti e l'affitto del locale. Ci sono anche 36 mesi di analisi (allievi attivi, chi tiene i nuovi, incassi, provenienza) e l'export in Excel.
+
+### Funziona anche senza internet, per esempio in una sala nel seminterrato?
+
+Sì. Askylo Studio tiene l'archivio sul telefono e sul computer della scuola: le schermate non aspettano la rete e, se la rete manca, si lavora lo stesso. Funziona su PC, tablet e telefono.
+
+### Dove finiscono i dati degli allievi?
+
+Il database è a Francoforte, in Europa. Ogni domenica l'archivio intero arriva per email a chi dirige, in un file che si riapre ovunque. Quando si fa una domanda all'agenda, un modello la traduce in una ricerca che l'app esegue sulla sua copia: il modello non vede mai una riga dell'archivio. L'allievo vede solo i suoi corsi, le sue figure e la sua quota.
+
+### Posso provarlo prima di usarlo con la mia scuola?
+
+Sì: la [scuola demo «Accademia Clave»](https://app.askylostudio.it/demo/ballo/) ha dieci insegnanti, più di duecento allievi e tre anni di lezioni inventate, da toccare in ogni parte. Con la propria scuola [si comincia gratis](https://app.askylostudio.it/?mestiere=ballo).
+
+---
+
+Le funzioni descritte sono quelle del gestionale e della demo a ottobre 2026; alcune si accendono scuola per scuola. Fa parte di [Clientylo](https://askylostudio.it/clientylo/), un'app di [Askylo](https://askylostudio.it/).
+
+
+---
+
+Fonte: https://askylostudio.it/gelaterie/index.md
+
+# Askylo Studio per le gelaterie
+
+> Il gestionale delle gelaterie, accanto alla cassa: una tessera sul telefono del cliente, senza nome e senza app (un QR, dieci timbri, il cono gratis), il voto a ogni gusto, i gusti finiti segnalati con l'ora, le torte gelato su ordinazione e venti modi di far tornare i clienti. Askylo Studio oggi si chiama Clientylo.
+
+Pagina: https://askylostudio.it/gelaterie/
+Demo: https://app.askylostudio.it/demo/gelateria/ (la «Gelateria Aurora», con gusti, clienti e numeri inventati)
+Comincia gratis: https://app.askylostudio.it/?mestiere=gelateria
+
+## La regola che decide tutto
+
+Al banco c'è la coda: tre secondi, inquadra, +1, fatto. Il cliente mostra il QR della sua pagina, il tablet lo legge, un tocco dà il timbro. Al decimo timbro il cono è gratis, qualunque cosa abbia preso. Niente nome, niente numero di telefono, niente registrazione. Se la rete cade, i timbri aspettano in coda e partono da soli.
+
+## 1. La pagina del cliente
+
+Un link o un QR sul bancone, e la tessera è sul telefono del cliente: niente app da scaricare.
+
+1. **La tessera, senza nome**: un QR e dieci timbri; soprannome e compleanno solo se li vuole dare lui.
+2. **Com'era oggi?**: i gusti presi da una griglia con le foto, un voto, e «era finito un gusto che volevi?». Si cambia per 48 ore.
+3. **I suoi gusti**: quelli votati meglio, e un gusto nuovo da provare proposto dalla gelateria.
+4. **Ordina una torta**: fino a tre gusti, le persone, il giorno del ritiro. Nome e telefono si chiedono solo qui.
+5. **Senza lattosio, vegano, senza glutine**: filtrano i gusti sul telefono del cliente.
+
+## 2. Il banco
+
+Un tablet sul bancone e un pulsante grande: «Inquadra la tessera» apre la fotocamera, compaiono numero e timbri e un solo pulsante, «+1 timbro». Accanto, la giornata: timbri, coni gratis, feedback, torte da preparare e gusti segnalati come finiti.
+
+## 3. Far tornare i clienti
+
+Venti tecniche, da accendere una per una. Ognuna ha le sue regole, mostra cosa vede il cliente e fa i conti sui dati della gelateria.
+
+- **Timbri e punti**: carta a timbri, timbri doppi nei giorni lenti, l'ora vuota, giornata di pioggia.
+- **Far tornare**: benvenuto, compleanno, porta un amico, grazie del parere, ci manchi, si riapre.
+- **Relazione**: assaggia il nuovo, cono sospeso.
+- **Livelli**: livelli, club dei fedelissimi.
+- **Prepagati**: carnet, gelato pass d'estate, ricarica con bonus.
+- **Sfide e collezioni**: sfida d'estate, collezione dei gusti, torte di famiglia.
+
+Di partenza sono accese la carta a timbri e il compleanno. Niente premi a sorte né oggetti in regalo: sono concorsi a premio (DPR 430/2001). Per carnet, pass e ricarica conviene sentire il commercialista.
+
+## 4. Chiedi alla tua gelateria
+
+Una casella sola, con parole proprie (per esempio: quale gusto finisce più spesso?). Le risposte arrivano dai timbri e dai feedback, sul dispositivo: il modello non vede mai una riga dell'archivio.
+
+## Tutto quello che serve
+
+- **Torte gelato**: ordinate dal telefono del cliente; da fare, pronta, ritirata.
+- **La vetrina dei gusti**: ogni gusto con miniatura, voto medio, quante volte preso e finito; si accende e si spegne con la stagione.
+- **I compleanni**: un cono in regalo sulla pagina di chi ha lasciato il compleanno.
+- **Per i turisti**: la pagina parla la lingua del telefono del cliente, nomi dei gusti compresi. Dieci lingue.
+- **Senza rete**: il banco lavora anche quando la rete cade.
+- **Accanto alla cassa**: niente importi, niente scontrini; la cassa fiscale resta quella della gelateria. Conta le visite, non gli euro.
+- **36 mesi di analisi**: timbri per mese, ore di punta, gusti più presi, meglio votati e più spesso finiti, tessere nuove, chi torna.
+- **Messaggi senza nome**: quello che il cliente non direbbe al banco.
+- **Stagione e ferie**: i conti tengono conto degli orari e delle chiusure.
+
+## I dati
+
+- **Una tessera, non una persona**: la tessera è un codice; nome e telefono solo per ritirare una torta.
+- **Le preferenze restano sul telefono del cliente**: non sono dati raccolti dalla gelateria.
+- **Restano in Europa, e restano tuoi**: database a Francoforte; ogni domenica l'archivio intero arriva per email.
+
+## Domande frequenti
+
+### Esiste una carta fedeltà digitale per gelaterie senza app e senza chiedere il nome?
+
+Sì: con Askylo Studio per le gelaterie la tessera sta sul telefono del cliente, aperta da un link o da un QR sul bancone. Dieci timbri e il cono è gratis, qualunque cosa abbia preso. Niente app da scaricare, niente nome, niente numero di telefono, niente registrazione: soprannome e compleanno li aggiunge il cliente, solo se vuole.
+
+### Quanto tempo serve per dare un timbro al banco?
+
+Tre secondi: il cliente mostra il QR della sua pagina, il tablet sul bancone lo legge e un solo pulsante dà «+1 timbro». Se la rete cade, i timbri aspettano in coda e partono da soli quando torna.
+
+### Come faccio a sapere quali gusti piacciono e quali finiscono troppo presto?
+
+Dopo il gelato il cliente dà un voto ai gusti presi e può segnalare un gusto che era finito, con l'ora. La sera leggi i voti gusto per gusto; la vetrina dei gusti mostra per ognuno il voto medio, quante volte è stato preso e quante volte è finito.
+
+### Sostituisce la cassa o il registratore fiscale?
+
+No. Askylo Studio sta accanto alla cassa: niente importi e niente scontrini, la cassa fiscale resta la tua. Conta le visite, non gli euro.
+
+### Come posso far tornare i clienti in gelateria?
+
+Ci sono venti tecniche da accendere una per una: la carta a timbri, i timbri doppi nei giorni lenti, l'ora vuota, la giornata di pioggia, il compleanno, «ci manchi», porta un amico, il carnet, il gelato pass d'estate e altre. Di partenza sono accese la carta a timbri e il compleanno. Niente premi a sorte, perché sono concorsi a premio (DPR 430/2001).
+
+### Si possono ordinare le torte gelato dal telefono?
+
+Sì: dalla sua pagina il cliente sceglie fino a tre gusti, le persone e il giorno del ritiro. Nome e telefono si chiedono solo qui, perché servono. In gelateria ogni torta passa da «da fare» a «pronta» a «ritirata».
+
+### Funziona anche con i turisti stranieri?
+
+Sì: la pagina del cliente parla la lingua del suo telefono, nomi dei gusti compresi. Le lingue sono dieci.
+
+### Dove restano i dati, e posso provarlo prima?
+
+Il database è a Francoforte e ogni domenica l'archivio intero arriva per email: te ne vai quando vuoi, con tutto. La [gelateria demo «Gelateria Aurora»](https://app.askylostudio.it/demo/gelateria/) ha tre anni di timbri, gusti, feedback e torte inventati; con la tua gelateria [si comincia gratis](https://app.askylostudio.it/?mestiere=gelateria).
+
+---
+
+Le funzioni descritte sono quelle della demo a ottobre 2026; alcune si accendono gelateria per gelateria. Fa parte di [Clientylo](https://askylostudio.it/clientylo/), un'app di [Askylo](https://askylostudio.it/).
+
+
+---
+
+Fonte: https://askylostudio.it/scrivylo/index.md
+
+# Scrivylo: scrivi, impagina e fai leggere il tuo libro
+
+> Scrivylo è l'app di Askylo per chi scrive libri, in prova su invito. Tiene insieme personaggi, luoghi e fili della trama mentre scrivi, trova le fonti, impagina il libro e lo fa leggere ai primi lettori. Si chiama Scrivylo in Italia e Writylo nel resto del mondo.
+
+Pagina: https://askylostudio.it/scrivylo/
+Prova nel browser: https://scrivylo.askylo.com/
+Invito: info@askylo.com
+
+## La bacheca del libro
+
+Personaggi, luoghi e fili della trama sul tavolo, con la linea del tempo. Dentro c'è già un libro intero d'esempio: l'Odissea nella traduzione di Pindemonte, con 40 personaggi, 28 eventi su 5 trame, fonti, revisioni d'esempio e glossario.
+
+## Ricerca e fonti
+
+PDF, pagine web, video con la trascrizione e memo vocali dal telefono entrano dentro il libro, ognuno con la sua fonte. Quando serve, la citazione si scrive in APA 7. Per i saggi ogni dato ha il suo livello di affidabilità, dalla A alla D, e i Numeri del libro controllano che i conti tornino in tutti i capitoli.
+
+## Impaginazione automatica
+
+«Formatta per KDP» sceglie formato, margini e sillabazione; poi Scrivylo guarda ogni pagina e sistema righe vedove, orfane e buchi bianchi. Esce un PDF da stampare, un ePub e un file Word. I formati sono 25, compatibili con KDP, Ingram e Lulu.
+
+## Revisione con Claude
+
+Claude propone, l'autore decide: ogni proposta ha un'etichetta, un rischio e la fonte verificata, e si applica, si adatta o si ignora paragrafo per paragrafo. Nella revisione accompagnata si scrive a mano sulla pagina stampata, e Claude legge anche le note a mano.
+
+## Lettori di prova
+
+Un link per ogni lettore: si legge sul telefono, si segna, si ascolta l'audiolibro e si lasciano domande, senza scaricare niente. Le domande tornano sulla bacheca come schede; quando il libro esce, il QR stampato le porta su Askylo.
+
+---
+
+Un'app di [Askylo](https://askylostudio.it/).
+
+
+---
+
+Fonte: https://askylostudio.it/suonylo/index.md
+
+# Suonylo: il pianoforte che respira
+
+> Suonylo è l'app di Askylo per chi suona, impara e ascolta il pianoforte. Un MIDI piatto suona come una macchina; Suonylo lo suona come un pianista, con forza, passo e respiro nota per nota, senza cambiare una nota. Si chiama Suonylo in Italia e Soundylo nel resto del mondo.
+
+Pagina: https://askylostudio.it/suonylo/
+Suona ora, gratis nel browser e senza account: https://askylostudio.it/yavi/gioco/
+
+## Il brano che respira
+
+- Dinamica: ogni nota con la sua forza.
+- Passo e respiro: il tempo giusto, con piccoli scarti.
+- Articolazione: note staccate, come le suona un pianista.
+- Sicurezza: ribattute ad almeno 150 ms.
+
+## Regia e Sorprendimi
+
+I brani in fila si uniscono con un ponte, un passaggio suonato che li lega senza silenzi (quattro stili). Con Sorprendimi esce un medley da 3, 6 o 9 minuti, con il racconto di come è costruito. Scalette salvate e Relax per il sottofondo.
+
+## Archivio
+
+Suonylo mette in ordine la collezione di MIDI per autore, durata e carattere, trova i doppioni e riduce per pianoforte i file d'orchestra. Prima di suonare, ogni brano passa i controlli che proteggono la meccanica (ribattute ≥ 150 ms, forza massima 100, stop di sicurezza).
+
+## Game e lezioni
+
+Le note scendono e aspettano sulla linea: con il tocco, la tastiera del computer o una tastiera vera. Poi il percorso: si ascolta, si trovano le note, si suona insieme al pianoforte dal 60 al 100% della velocità, e alla fine c'è il saggio.
+
+## Canta
+
+Il pianoforte dà la nota e la sposta con la voce; il microfono ascolta solo chi canta e ogni nota riceve un voto in centesimi di tono.
+
+## Nei piani a pagamento
+
+- Da una registrazione mp3 al MIDI, con note e pedale.
+- Spartiti: da una foto o un PDF al MIDI, e dal suonato allo spartito a due pentagrammi.
+- Pianoforte e voce registrati insieme.
+- Separazione di voce e strumenti, con il karaoke.
+- Accordi per battuta (anche Nashville), scaletta e prova generale per chi suona in pubblico.
+- Per gli insegnanti: allievi, compiti e saggi, con Clientylo per le lezioni e Askylo Live per il saggio.
+- Pianoforti che suonano da soli: compatibile con Yamaha Disklavier ENSPIRE (Yamaha e Disklavier sono marchi di Yamaha Corporation).
+
+---
+
+Un'app di [Askylo](https://askylostudio.it/).
+
+
+---
+
+Fonte: https://askylostudio.it/nutrylo/index.md
+
+# Nutrylo: la settimana in cucina, con la lista della spesa pronta
+
+> Nutrylo è l'app di Askylo per chi cucina a casa e per i nutrizionisti. È in arrivo: la demo è aperta a tutti e la lista d'attesa è aperta. Dici chi mangia, che cosa hai in cucina e dove fai la spesa: Nutrylo prepara le cene della settimana, la lista della spesa con il prezzo stimato e i passaggi giusti per i tuoi elettrodomestici.
+
+Pagina: https://askylostudio.it/nutrylo/
+Demo: https://askylostudio.it/nutrylab/
+Lista d'attesa: info@askylo.com
+
+## La stessa ricetta, per i tuoi elettrodomestici
+
+Robot da cucina e versione, friggitrice ad aria, pentola a pressione, il materiale delle pentole: Nutrylo riscrive i passaggi per quello che c'è davvero in cucina. Tiene il conto delle piante diverse della settimana (obiettivo 30), delle fibre e dei 14 allergeni dell'Unione europea.
+
+## Il ricettario di casa
+
+Ogni persona di casa ha il suo profilo, le sue preferite e le sue cartelle. Le ricette arrivano da un link, da un video, da una foto o dai post salvati; da un video lungo Nutrylo ricava tutte le ricette che ci sono dentro, con attrezzatura e quantità.
+
+## Per i nutrizionisti (in arrivo)
+
+Il nutrizionista scrive il piano come sempre; il paziente lo ritrova con la spesa e le ricette adatte alla sua cucina. Con Clientylo per le visite e l'agenda, nella stessa pagina del paziente.
+
+## Le regole di Nutrylo
+
+- L'app non prescrive: piani e diete li decide il professionista.
+- I 14 allergeni dell'Unione europea sempre in vista.
+- Calorie e numeri si possono spegnere.
+- Nessuna promessa di salute: solo varietà, stagione e cucina vera.
+- Prezzi e nutrienti sono stime.
+
+---
+
+Un'app di [Askylo](https://askylostudio.it/).

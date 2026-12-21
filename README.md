@@ -141,3 +141,20 @@ rumeno, ucraino, olandese, danese, svedese, albanese.
 
 Le traduzioni sono automatiche: vanno riviste da un madrelingua prima di fare
 pubblicità nel paese.
+
+## Per le IA e i motori di ricerca (GEO, dal 21/12/2026)
+
+- `robots.txt` apre tutto il sito, anche ai robot delle IA (GPTBot, ClaudeBot, PerplexityBot, Google-Extended…);
+  `sitemap.xml` elenca **solo le pagine pubbliche**: chi aggiunge una pagina pubblica la aggiunge lì, chi
+  fa una pagina riservata le mette `<meta name="robots" content="noindex">` e **non** la mette in sitemap
+  né in `llms.txt` (oggi fuori: `prima/`, `scriptorium/`, `sito/`, le pagine `noindex` di `yavi/`).
+- `llms.txt` (formato llmstxt.org) descrive l'ecosistema e porta alle versioni Markdown delle pagine
+  (`index.md` accanto a ogni `index.html` principale); `llms-full.txt` è la loro somma. **Chi cambia i testi di
+  una pagina cambia anche il suo `index.md`**, poi rifà `llms-full.txt` (concatenazione degli `index.md`).
+- `.nojekyll` serve perché GitHub Pages pubblichi i `.md` così come sono, senza trasformarli in HTML.
+- Ogni pagina principale ha un blocco `application/ld+json` (Organization, WebSite, SoftwareApplication; nelle
+  pagine dei mestieri anche FAQPage). Le domande del JSON-LD sono **le stesse** della sezione «Domande»
+  visibile in pagina: si cambiano insieme. Niente prezzi, recensioni o voti inventati.
+- **Attenzione:** `index.html` e le quattro landing (`scrivylo/`, `suonylo/`, `clientylo/`, `nutrylo/`) si
+  rifanno da `~/Documents/ASKYLO-LANDING`: prima di ricopiarle da lì, portare nel sorgente il JSON-LD, i meta
+  e (per la casa) la sezione «In breve», altrimenti spariscono.
