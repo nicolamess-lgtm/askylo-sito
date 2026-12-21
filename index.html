@@ -3,14 +3,150 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Askylo · la piazza delle domande e i mondi di chi crea</title>
-<meta name="description" content="Al centro le domande del pubblico, intorno le app per creare: Scrivylo per i libri, Suonylo per il pianoforte, Clientylo per gli studi, Nutrylo per la cucina.">
+<title>Askylo · la piazza delle domande e le sue app: Scrivylo, Suonylo, Clientylo, Nutrylo</title>
+<meta name="description" content="Al centro Askylo Live, le domande del pubblico agli eventi e ai libri; intorno le app per creare: Scrivylo per i libri, Suonylo per il pianoforte, Clientylo, il gestionale per gli studi, e Nutrylo per la cucina.">
 <link rel="canonical" href="https://askylostudio.it/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="it_IT">
-<meta property="og:title" content="Askylo · la piazza delle domande e i mondi di chi crea">
-<meta property="og:description" content="Al centro le domande del pubblico, intorno le app per creare: Scrivylo per i libri, Suonylo per il pianoforte, Clientylo per gli studi, Nutrylo per la cucina.">
+<meta property="og:title" content="Askylo · la piazza delle domande e le sue app: Scrivylo, Suonylo, Clientylo, Nutrylo">
+<meta property="og:description" content="Al centro Askylo Live, le domande del pubblico agli eventi e ai libri; intorno le app per creare: Scrivylo per i libri, Suonylo per il pianoforte, Clientylo, il gestionale per gli studi, e Nutrylo per la cucina.">
 <meta property="og:url" content="https://askylostudio.it/">
+<meta property="og:site_name" content="Askylo">
+<meta name="twitter:card" content="summary">
+<link rel="alternate" type="text/markdown" href="/index.md" title="Questa pagina in Markdown">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://askylostudio.it/#organizzazione",
+   "name": "Askylo",
+   "url": "https://askylostudio.it/",
+   "logo": "https://askylostudio.it/apple-touch-icon.png",
+   "sameAs": [
+    "https://askylo.com/"
+   ],
+   "email": "info@askylo.com",
+   "description": "Askylo: al centro Askylo Live, la piazza delle domande del pubblico; intorno le app per creare: Scrivylo per i libri, Suonylo per il pianoforte, Clientylo per gli studi, Nutrylo per la cucina."
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://askylostudio.it/#sito",
+   "url": "https://askylostudio.it/",
+   "name": "Askylo",
+   "inLanguage": "it",
+   "publisher": {
+    "@id": "https://askylostudio.it/#organizzazione"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://askylo.com/#app",
+   "name": "Askylo Live",
+   "alternateName": "Askylo",
+   "url": "https://askylo.com/",
+   "applicationCategory": "CommunicationApplication",
+   "operatingSystem": "Web",
+   "description": "La piazza delle domande: il pubblico chiede, chi parla risponde, e le domande restano. Domande dal vivo, sondaggi e temi agli eventi; le domande ai libri con il QR stampato; relatori, autori e professionisti a cui chiedere.",
+   "inLanguage": "it",
+   "publisher": {
+    "@id": "https://askylostudio.it/#organizzazione"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://askylostudio.it/scrivylo/#app",
+   "name": "Scrivylo",
+   "url": "https://askylostudio.it/scrivylo/",
+   "applicationCategory": "BusinessApplication",
+   "applicationSubCategory": "Scrittura, ricerca e impaginazione di libri",
+   "operatingSystem": "Web",
+   "description": "Per chi scrive libri, in prova su invito: la bacheca del libro con personaggi, luoghi e linea del tempo, le fonti al loro posto con la citazione in APA, l'impaginazione automatica per la stampa (PDF, ePub, Word; formati compatibili con KDP, Ingram e Lulu), la revisione con Claude e i primi lettori con un link.",
+   "featureList": [
+    "Bacheca con personaggi, luoghi e linea del tempo",
+    "Fonti e bibliografia APA 7",
+    "Impaginazione automatica per KDP, Ingram e Lulu",
+    "Revisione con Claude, paragrafo per paragrafo",
+    "Lettori di prova con un link"
+   ],
+   "inLanguage": "it",
+   "publisher": {
+    "@id": "https://askylostudio.it/#organizzazione"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://askylostudio.it/suonylo/#app",
+   "name": "Suonylo",
+   "url": "https://askylostudio.it/suonylo/",
+   "applicationCategory": "MultimediaApplication",
+   "applicationSubCategory": "Pianoforte: ascolto, studio e MIDI",
+   "operatingSystem": "Web",
+   "description": "Il pianoforte che respira: un MIDI piatto suonato come un pianista (dinamica, passo, articolazione), playlist legate dai ponti e medley a sorpresa, l'archivio dei MIDI in ordine, il Game con le note che ti aspettano, lezioni dieci minuti al giorno e Canta.",
+   "featureList": [
+    "Umanizzazione dei file MIDI",
+    "Regia: playlist legate da ponti e Sorprendimi",
+    "Archivio dei MIDI con riduzione per pianoforte",
+    "Game e lezioni",
+    "Canta, con il voto in cent"
+   ],
+   "inLanguage": "it",
+   "publisher": {
+    "@id": "https://askylostudio.it/#organizzazione"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://askylostudio.it/clientylo/#app",
+   "name": "Clientylo",
+   "alternateName": "Askylo Studio",
+   "url": "https://askylostudio.it/clientylo/",
+   "applicationCategory": "BusinessApplication",
+   "applicationSubCategory": "Gestionale per studi e professionisti che lavorano con i clienti",
+   "operatingSystem": "Web",
+   "description": "Il gestionale per chi lavora con le persone (prima si chiamava Askylo Studio). Ogni cliente ha una pagina tutta sua, bella come un sito, con il percorso, le prenotazioni, il pacchetto e i messaggi; lo studio ha un gestionale che risponde alle domande. Un gestionale diverso per ogni mestiere: massaggi e benessere, massofisioterapia, estetica, personal trainer, psicologia, insegnanti di musica, scuole di ballo, gelaterie, campeggi e B&B.",
+   "featureList": [
+    "Pagina personale per ogni cliente",
+    "Domande pronte sui numeri dello studio",
+    "Connettore per Claude, in sola lettura",
+    "Copia dei dati sul dispositivo, funziona anche senza rete",
+    "Cestino e backup ogni domenica",
+    "Un gestionale per ogni mestiere"
+   ],
+   "audience": {
+    "@type": "BusinessAudience",
+    "audienceType": "Studi di massaggi e benessere, massofisioterapisti, estetiste, personal trainer, psicologi, insegnanti di musica, scuole di ballo, gelaterie, campeggi e B&B"
+   },
+   "inLanguage": "it",
+   "publisher": {
+    "@id": "https://askylostudio.it/#organizzazione"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://askylostudio.it/nutrylo/#app",
+   "name": "Nutrylo",
+   "url": "https://askylostudio.it/nutrylo/",
+   "applicationCategory": "LifestyleApplication",
+   "applicationSubCategory": "Menù della settimana, ricette e lista della spesa",
+   "operatingSystem": "Web",
+   "description": "In arrivo (demo aperta e lista d'attesa). Dici chi mangia, dove fai la spesa e che cosa hai in cucina: Nutrylo prepara la settimana, la spesa stimata e i passaggi per i tuoi elettrodomestici. Per i nutrizionisti, piani e guide per i pazienti. Non prescrive diete.",
+   "featureList": [
+    "Cene della settimana con la spesa stimata",
+    "Passaggi per robot da cucina, friggitrice ad aria e pentola a pressione",
+    "30 piante a settimana e 14 allergeni UE",
+    "Ricettario di casa, anche da video e foto",
+    "Per i nutrizionisti: il piano nella cucina del paziente"
+   ],
+   "inLanguage": "it",
+   "publisher": {
+    "@id": "https://askylostudio.it/#organizzazione"
+   }
+  }
+ ]
+}
+</script>
 <meta name="theme-color" content="#111A2E">
 <link rel="icon" href="/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -136,6 +272,23 @@ h1 em{font-style:italic;font-weight:400;color:#FFE08A}
 .btn.pieno{background:var(--giallo);color:var(--inchiostro)}
 .btn.pieno:hover{background:#FFC928}
 .btn.vuoto{background:transparent;border-color:rgba(245,241,232,.3)}
+/* In breve: le stesse app dell'orbita, scritte nella pagina (si leggono anche senza JavaScript) */
+.in-breve{padding-block:clamp(44px,7vw,80px);border-top:1px solid var(--linea)}
+.in-breve h2{font-size:clamp(26px,3.4vw,40px);line-height:1.05;margin-top:8px}
+.in-breve h2 em{color:#FFE08A;font-weight:400}
+.in-breve .intro{color:var(--muto);margin-top:12px;max-width:64ch}
+.app-griglia{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:14px;margin-top:26px}
+.app{border:1px solid var(--linea);border-top:3px solid var(--c);border-radius:18px;padding:16px 16px 18px;background:rgba(255,255,255,.04);display:flex;flex-direction:column;gap:8px;min-width:0}
+.app h3{font-size:21px}
+.app h3 b{color:var(--giallo)}
+.app p{color:var(--muto);font-size:14.5px;line-height:1.45}
+.app ul{margin:0;padding-left:18px;display:grid;gap:4px;font-size:14px}
+.app .arrivo{display:inline-block;vertical-align:middle;margin-left:6px;font-family:var(--f-testo);font-size:10.5px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:#FFD86B;border:1px dashed rgba(255,216,107,.55);border-radius:999px;padding:1px 8px}
+.app .vai{margin-top:auto;padding-top:6px;font-weight:700;font-size:14.5px;color:#FFE7A0;text-decoration:none}
+.app .vai:hover{text-decoration:underline;text-underline-offset:3px}
+.mestieri-righe{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;color:var(--muto);font-size:14.5px}
+.mestieri-righe a{border:1px solid rgba(245,241,232,.28);border-radius:999px;padding:6px 12px;text-decoration:none;color:var(--testo)}
+.mestieri-righe a:hover{border-color:var(--giallo);color:#FFE7A0}
 .piede{color:var(--muto);font-size:13px;padding-block:18px 26px;border-top:1px solid var(--linea)}
 .piede .wrap{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between}
 .toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);opacity:0;background:var(--carta);color:var(--inchiostro);border-radius:12px;padding:10px 14px;font-size:14px;max-width:min(92vw,460px);z-index:40;transition:opacity .25s,transform .25s;pointer-events:none}
@@ -183,7 +336,7 @@ h1 em{font-style:italic;font-weight:400;color:#FFE08A}
         <svg class="fili" id="fili" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"></svg>
         <button class="cuore" type="button" id="cuore" aria-label="Askylo Live, la piazza"><span><b>Askylo</b><small>la piazza delle domande</small></span></button>
       </div>
-      <aside class="scheda" id="scheda" aria-live="polite"></aside>
+      <aside class="scheda" id="scheda" aria-live="polite"><p class="eti">Come funziona</p><h2>Tocca un mondo.</h2><p>Al centro c'è Askylo, la piazza delle domande. Intorno le app per creare, legate dai fili di quello che si scambiano.</p><ul><li>Le domande del pubblico arrivano a chi può rispondere</li><li>Ogni mondo ha la sua pagina da provare</li><li>Un account Askylo, sempre più app</li></ul><a class="porta-mondo" href="#inizia">Vai alla piazza ↓</a></aside>
     </div>
   </div>
 </header>
@@ -208,6 +361,52 @@ h1 em{font-style:italic;font-weight:400;color:#FFE08A}
       <a class="btn pieno" href="https://askylo.com/">Entra nella piazza</a>
       <a class="btn vuoto" href="#orbita">Scegli un mondo</a>
     </div>
+  </div>
+</section>
+
+<section class="in-breve" id="in-breve" aria-labelledby="titolo-breve">
+  <div class="wrap">
+    <p class="occhiello">In breve</p>
+    <h2 id="titolo-breve">Askylo e le sue app, <em>una per una</em>.</h2>
+    <p class="intro">Al centro c'è Askylo Live, la piazza delle domande. Intorno le app per creare: libri, musica, studi e cucina. Con l'account Askylo entri già in Askylo e in Scrivylo; le altre app arrivano una alla volta, e ognuna tiene i suoi dati per conto suo.</p>
+    <div class="app-griglia">
+      <article class="app" style="--c:var(--giallo)">
+        <h3>Askylo <b>Live</b></h3>
+        <p>Il pubblico chiede, chi parla risponde. E le domande restano.</p>
+        <ul><li>Domande dal vivo, sondaggi e temi agli eventi</li><li>Le domande ai libri, con il QR stampato</li><li>Relatori, autori e professionisti a cui chiedere</li></ul>
+        <a class="vai" href="https://askylo.com/">Entra nella piazza →</a>
+      </article>
+      <article class="app" style="--c:var(--scrivylo)">
+        <h3>Scriv<b>y</b>lo</h3>
+        <p>Scrivi, impagina e fai leggere il tuo libro.</p>
+        <ul><li>La bacheca con personaggi, luoghi e linea del tempo</li><li>Impaginazione automatica per la stampa e l'ebook</li><li>I primi lettori con un link, prima di pubblicare</li></ul>
+        <a class="vai" href="/scrivylo/">Scopri Scrivylo →</a>
+      </article>
+      <article class="app" style="--c:var(--suonylo)">
+        <h3>Suon<b>y</b>lo</h3>
+        <p>Il pianoforte che respira: ascolti, impari, suoni.</p>
+        <ul><li>Un MIDI piatto suonato come un pianista</li><li>Medley a sorpresa e playlist legate dai ponti</li><li>Game, lezioni dieci minuti al giorno e Canta</li></ul>
+        <a class="vai" href="/suonylo/">Scopri Suonylo →</a>
+      </article>
+      <article class="app" style="--c:var(--clientylo)">
+        <h3>Client<b>y</b>lo</h3>
+        <p>Il gestionale per chi lavora con le persone. Prima si chiamava Askylo Studio.</p>
+        <ul><li>La pagina del cliente, bella come un sito</li><li>Un gestionale che risponde alle tue domande</li><li>Un gestionale diverso per ogni mestiere</li></ul>
+        <a class="vai" href="/clientylo/">Scopri Clientylo →</a>
+      </article>
+      <article class="app" style="--c:var(--nutrylo)">
+        <h3>Nutr<b>y</b>lo <span class="arrivo">In arrivo</span></h3>
+        <p>La settimana in cucina, con la lista della spesa pronta.</p>
+        <ul><li>Il menù della settimana con la spesa stimata per negozio</li><li>Ricette adattate a Bimby, friggitrice e pentole</li><li>Per i nutrizionisti: piani e guide per i pazienti</li></ul>
+        <a class="vai" href="/nutrylo/">Scopri Nutrylo →</a>
+      </article>
+    </div>
+    <p class="mestieri-righe"><span>Clientylo, mestiere per mestiere:</span>
+      <a href="/benessere/">Massaggi, estetica e benessere</a>
+      <a href="/scuole-di-ballo/">Scuole di ballo e aerofitness</a>
+      <a href="/gelaterie/">Gelaterie</a>
+      <a href="/clientylo/">Personal trainer, psicologia, musica, campeggi e B&amp;B</a>
+    </p>
   </div>
 </section>
 <footer class="piede">

@@ -1,0 +1,34 @@
+# Askylo
+
+> Askylo è una famiglia di app. Al centro c'è Askylo Live (askylo.com), la piazza delle domande: il pubblico chiede, chi parla risponde, e le domande restano. Intorno le app per creare: Scrivylo per i libri, Suonylo per il pianoforte, Clientylo (prima Askylo Studio) il gestionale per gli studi e per chi lavora con i clienti, e Nutrylo per la cucina (in arrivo). Questo sito, askylostudio.it, è la casa dell'ecosistema e ospita le pagine delle app finché i loro domini non sono attivi.
+
+Le pagine sono in italiano. Ogni pagina principale ha anche una versione in Markdown (stesso indirizzo con `index.md`). Le persone, gli studi e i numeri che compaiono nelle demo sono inventati. Le funzioni segnate «in arrivo» non ci sono ancora. Contatti: info@askylo.com.
+
+## Le app
+
+- [Askylo: la casa dell'ecosistema](https://askylostudio.it/index.md): le cinque app in breve e come si parlano tra loro
+- [Askylo Live](https://askylo.com/): domande dal vivo, sondaggi e temi agli eventi; le domande ai libri con il QR stampato; relatori, autori e professionisti a cui chiedere
+- [Clientylo, il gestionale per chi lavora con le persone](https://askylostudio.it/clientylo/index.md): ogni cliente ha la sua pagina, il gestionale risponde alle domande, un gestionale diverso per ogni mestiere (massaggi e benessere, massofisioterapia, estetica, personal trainer, psicologia, insegnanti di musica, scuole di ballo, gelaterie, campeggi e B&B); demo per ogni mestiere e prova gratis
+- [Scrivylo](https://askylostudio.it/scrivylo/index.md): per chi scrive libri, in prova su invito: bacheca di personaggi e trama, fonti con citazioni APA, impaginazione automatica per KDP, Ingram e Lulu, revisione con Claude, lettori di prova
+- [Suonylo](https://askylostudio.it/suonylo/index.md): il pianoforte che respira: MIDI suonati come da un pianista, playlist con i ponti, archivio, Game, lezioni e Canta
+- [Nutrylo](https://askylostudio.it/nutrylo/index.md): in arrivo: menù della settimana, spesa stimata, ricette per i propri elettrodomestici; per i nutrizionisti il piano nella cucina del paziente
+
+## Il gestionale, mestiere per mestiere
+
+- [Studi di massaggi, estetica e benessere](https://askylostudio.it/benessere/index.md): scheda cliente in trenta secondi, pagina personale del cliente senza app, agenda per sala, pacchetti e buoni regalo, Treatwell e Google Calendar, importazione da Melon, connettore per Claude in arrivo; domande frequenti
+- [Scuole di ballo e aerofitness](https://askylostudio.it/scuole-di-ballo/index.md): presenze in un tocco, quote, tessere e certificati medici, pagina dell'allievo col video della figura, «Non ci sono» e recuperi, bilancia di coppia, agenda master e agenda per insegnante; domande frequenti
+- [Gelaterie](https://askylostudio.it/gelaterie/index.md): tessera fedeltà sul telefono senza app e senza nome, timbro al banco in tre secondi, voti gusto per gusto, gusti finiti, torte gelato, venti tecniche per far tornare i clienti; domande frequenti
+
+## Provare
+
+- [App Clientylo / Askylo Studio](https://app.askylostudio.it/): si comincia gratis
+- [Demo scuola di ballo](https://app.askylostudio.it/demo/ballo/)
+- [Demo gelateria](https://app.askylostudio.it/demo/gelateria/)
+- [Demo massaggi e benessere](https://app.askylostudio.it/?demo=olistico)
+- [Demo Nutrylo (NutryLab)](https://askylostudio.it/nutrylab/)
+
+## Optional
+
+- [Askylo Yavi](https://askylostudio.it/yavi/): l'app per Mac e per il browser per suonare con le note che scendono e far suonare un Yamaha Disklavier ENSPIRE; gratis, senza account
+- [Giochi di Gylo](https://askylostudio.it/giochi/): Mail Rush e i prossimi videogiochi
+- [Testo completo per le IA](https://askylostudio.it/llms-full.txt): tutte le pagine in Markdown in un file solo
